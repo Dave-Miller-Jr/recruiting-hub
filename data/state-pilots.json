@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-28",
+ "lastRun": "2026-11-29",
  "total": 327,
  "baseline": "2026-11-14",
  "jobs": {
@@ -67,7 +67,7 @@
     "VFR"
    ],
    "firstSeen": "2026-11-24",
-   "new": true
+   "new": false
   },
   "12510": {
    "id": "12510",
