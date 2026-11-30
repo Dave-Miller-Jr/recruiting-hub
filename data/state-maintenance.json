@@ -1,8 +1,42 @@
 {
  "lastRun": "2026-11-30",
- "total": 327,
+ "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
+  "13038": {
+   "id": "13038",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "OK",
+   "city": "Stillwater",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC130"
+   ],
+   "fr": [],
+   "firstSeen": "2026-11-30",
+   "new": true
+  },
+  "13006": {
+   "id": "13006",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "IL",
+   "city": "Rockford",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC145"
+   ],
+   "fr": [],
+   "firstSeen": "2026-11-30",
+   "new": true
+  },
   "12844": {
    "id": "12844",
    "title": "Aviation Maintenance Technician 135",

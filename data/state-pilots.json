@@ -1,8 +1,53 @@
 {
  "lastRun": "2026-11-30",
- "total": 327,
+ "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
+  "13008": {
+   "id": "13008",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NM",
+   "city": "Las Cruces",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$40,000 Annual Stipend"
+   ],
+   "ac": [
+    "EC135",
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-11-30",
+   "new": true
+  },
+  "13007": {
+   "id": "13007",
+   "title": "Fixed Wing Pilot",
+   "kinds": [
+    "pilot",
+    "fixed"
+   ],
+   "st": "NM",
+   "city": "Farmington",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-on Bonus"
+   ],
+   "ac": [
+    "PC-12"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": "2026-11-30",
+   "new": true
+  },
   "12643": {
    "id": "12643",
    "title": "Helicopter Pilot",
@@ -649,28 +694,6 @@
    ],
    "fr": [
     "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
-  "10833": {
-   "id": "10833",
-   "title": "Fixed Wing Pilot",
-   "kinds": [
-    "pilot",
-    "fixed"
-   ],
-   "st": "NM",
-   "city": "Las Cruces",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$60,000 Stipend"
-   ],
-   "ac": [
-    "PC-12"
-   ],
-   "fr": [
-    "IFR"
    ],
    "firstSeen": null,
    "new": false
@@ -2319,29 +2342,6 @@
    "firstSeen": null,
    "new": false
   },
-  "6417": {
-   "id": "6417",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "NM",
-   "city": "Las Cruces",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$40,000 Annual Stipend"
-   ],
-   "ac": [
-    "EC135",
-    "AS350"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
   "6139": {
    "id": "6139",
    "title": "Helicopter Pilot",
@@ -2894,6 +2894,53 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-11-25"
+  },
+  {
+   "id": "10833",
+   "title": "Fixed Wing Pilot",
+   "kinds": [
+    "pilot",
+    "fixed"
+   ],
+   "st": "NM",
+   "city": "Las Cruces",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$60,000 Stipend"
+   ],
+   "ac": [
+    "PC-12"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-11-30"
+  },
+  {
+   "id": "6417",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NM",
+   "city": "Las Cruces",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$40,000 Annual Stipend"
+   ],
+   "ac": [
+    "EC135",
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-11-30"
   }
  ]
 }

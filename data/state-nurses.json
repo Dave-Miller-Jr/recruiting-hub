@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-11-30",
- "total": 327,
+ "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
   "12611": {
@@ -297,21 +297,6 @@
    "hl": [
     "$6,000 Annual Stipend"
    ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "11232": {
-   "id": "11232",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "UT",
-   "city": "Lehi",
-   "type": "Regular Full-Time",
-   "hl": [],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -1269,6 +1254,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-11-20"
+  },
+  {
+   "id": "11232",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "UT",
+   "city": "Lehi",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-11-30"
   }
  ]
 }
