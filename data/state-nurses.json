@@ -1,8 +1,23 @@
 {
  "lastRun": "2026-11-30",
- "total": 323,
+ "total": 324,
  "baseline": "2026-11-14",
  "jobs": {
+  "12973": {
+   "id": "12973",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "CA",
+   "city": "Visalia",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-30",
+   "new": true
+  },
   "12611": {
    "id": "12611",
    "title": "Flight Nurse",
