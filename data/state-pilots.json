@@ -1,8 +1,74 @@
 {
- "lastRun": "2026-12-01",
- "total": 326,
+ "lastRun": "2026-12-02",
+ "total": 325,
  "baseline": "2026-11-14",
  "jobs": {
+  "13104": {
+   "id": "13104",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "GA",
+   "city": "Atlanta",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-on Bonus"
+   ],
+   "ac": [
+    "EC145"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": "2026-12-02",
+   "new": true
+  },
+  "13071": {
+   "id": "13071",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "KY",
+   "city": "Somerset",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$12,500 Location Stipend"
+   ],
+   "ac": [
+    "EC130"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-02",
+   "new": true
+  },
+  "13040": {
+   "id": "13040",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NV",
+   "city": "Gardnerville",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign On Bonus"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-02",
+   "new": true
+  },
   "13008": {
    "id": "13008",
    "title": "Helicopter Pilot",
@@ -1345,28 +1411,6 @@
    "type": "Regular Full-Time",
    "hl": [
     "$15,000 Location Stipend"
-   ],
-   "ac": [
-    "EC145"
-   ],
-   "fr": [
-    "IFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
-  "10006": {
-   "id": "10006",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "GA",
-   "city": "Atlanta",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-on Bonus"
    ],
    "ac": [
     "EC145"
@@ -2985,6 +3029,29 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-11-30"
+  },
+  {
+   "id": "10006",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "GA",
+   "city": "Atlanta",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-on Bonus"
+   ],
+   "ac": [
+    "EC145"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-02"
   }
  ]
 }

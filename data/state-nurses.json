@@ -1,8 +1,25 @@
 {
- "lastRun": "2026-12-01",
- "total": 326,
+ "lastRun": "2026-12-02",
+ "total": 325,
  "baseline": "2026-11-14",
  "jobs": {
+  "13137": {
+   "id": "13137",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "KS",
+   "city": "Wichita",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$6,000 Annual Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-02",
+   "new": true
+  },
   "12973": {
    "id": "12973",
    "title": "Flight Nurse",
@@ -109,21 +126,6 @@
    ],
    "st": "NE",
    "city": "Norfolk",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-11-19",
-   "new": false
-  },
-  "12213": {
-   "id": "12213",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "AZ",
-   "city": "Tucson",
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
@@ -312,21 +314,6 @@
    "hl": [
     "$6,000 Annual Stipend"
    ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "11126": {
-   "id": "11126",
-   "title": "Temporary Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "CA",
-   "city": "Thermal",
-   "type": "Temporary Full-Time",
-   "hl": [],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -730,23 +717,6 @@
    "type": "Regular Full-Time",
    "hl": [
     "$30,000 Sign On Bonus"
-   ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10274": {
-   "id": "10274",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "AZ",
-   "city": "Quartzsite",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$6,000 Annual Location Stipend & $8,000 Sign On Bonus"
    ],
    "ac": [],
    "fr": [],
@@ -1285,6 +1255,56 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-11-30"
+  },
+  {
+   "id": "12213",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "AZ",
+   "city": "Tucson",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-02"
+  },
+  {
+   "id": "11126",
+   "title": "Temporary Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "CA",
+   "city": "Thermal",
+   "type": "Temporary Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-02"
+  },
+  {
+   "id": "10274",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "AZ",
+   "city": "Quartzsite",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$6,000 Annual Location Stipend & $8,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-02"
   }
  ]
 }

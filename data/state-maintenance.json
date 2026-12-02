@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-01",
- "total": 326,
+ "lastRun": "2026-12-02",
+ "total": 325,
  "baseline": "2026-11-14",
  "jobs": {
   "13038": {
@@ -495,25 +495,6 @@
    "firstSeen": null,
    "new": false
   },
-  "10425": {
-   "id": "10425",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "IL",
-   "city": "Cahokia",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign on Bonus"
-   ],
-   "ac": [
-    "EC145"
-   ],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "10399": {
    "id": "10399",
    "title": "Aviation Maintenance Technician 135",
@@ -763,6 +744,26 @@
    "firstSeen": "2026-11-24",
    "new": true,
    "removedOn": "2026-11-25"
+  },
+  {
+   "id": "10425",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "IL",
+   "city": "Cahokia",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign on Bonus"
+   ],
+   "ac": [
+    "EC145"
+   ],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-02"
   }
  ]
 }

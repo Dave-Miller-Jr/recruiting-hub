@@ -1,8 +1,23 @@
 {
- "lastRun": "2026-12-01",
- "total": 326,
+ "lastRun": "2026-12-02",
+ "total": 325,
  "baseline": "2026-11-14",
  "jobs": {
+  "13039": {
+   "id": "13039",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "OK",
+   "city": "Stillwater",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-02",
+   "new": true
+  },
   "12610": {
    "id": "12610",
    "title": "Flight Paramedic",
