@@ -1,8 +1,23 @@
 {
- "lastRun": "2026-12-02",
- "total": 325,
+ "lastRun": "2026-12-03",
+ "total": 328,
  "baseline": "2026-11-14",
  "jobs": {
+  "13173": {
+   "id": "13173",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "AZ",
+   "city": "Rio Rico",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-03",
+   "new": true
+  },
   "13039": {
    "id": "13039",
    "title": "Flight Paramedic",

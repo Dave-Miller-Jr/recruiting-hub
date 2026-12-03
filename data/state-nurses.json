@@ -1,8 +1,23 @@
 {
- "lastRun": "2026-12-02",
- "total": 325,
+ "lastRun": "2026-12-03",
+ "total": 328,
  "baseline": "2026-11-14",
  "jobs": {
+  "13174": {
+   "id": "13174",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "AZ",
+   "city": "Show Low",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-03",
+   "new": true
+  },
   "13137": {
    "id": "13137",
    "title": "Flight Nurse",
@@ -157,21 +172,6 @@
    "st": "GA",
    "city": "Oxford",
    "type": "Per Diem",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-11-19",
-   "new": false
-  },
-  "11949": {
-   "id": "11949",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "GA",
-   "city": "Blairsville",
-   "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
    "fr": [],
@@ -1305,6 +1305,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-02"
+  },
+  {
+   "id": "11949",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "GA",
+   "city": "Blairsville",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-03"
   }
  ]
 }

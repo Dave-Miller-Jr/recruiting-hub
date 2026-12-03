@@ -1,8 +1,27 @@
 {
- "lastRun": "2026-12-02",
- "total": 325,
+ "lastRun": "2026-12-03",
+ "total": 328,
  "baseline": "2026-11-14",
  "jobs": {
+  "13204": {
+   "id": "13204",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "KS",
+   "city": "Liberal",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$5,000 Annual Location Stipend working a 14/14 scheduled"
+   ],
+   "ac": [
+    "PC-12"
+   ],
+   "fr": [],
+   "firstSeen": "2026-12-03",
+   "new": true
+  },
   "13038": {
    "id": "13038",
    "title": "Aviation Maintenance Technician 135",
@@ -35,6 +54,23 @@
    ],
    "fr": [],
    "firstSeen": "2026-11-30",
+   "new": true
+  },
+  "13005": {
+   "id": "13005",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "KS",
+   "city": "Wichita",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$5,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-03",
    "new": true
   },
   "12844": {
@@ -70,6 +106,21 @@
    "fr": [],
    "firstSeen": "2026-11-24",
    "new": false
+  },
+  "12708": {
+   "id": "12708",
+   "title": "Part 145 Quality Control Inspector",
+   "kinds": [
+    "quality"
+   ],
+   "st": "PA",
+   "city": "West Mifflin",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-03",
+   "new": true
   },
   "12642": {
    "id": "12642",
@@ -247,23 +298,6 @@
    ],
    "ac": [
     "EC135"
-   ],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10578": {
-   "id": "10578",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "AZ",
-   "city": "Mesa",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "AS350"
    ],
    "fr": [],
    "firstSeen": null,
@@ -611,23 +645,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9901": {
-   "id": "9901",
-   "title": "Aviation Maintenance Technician 135 Relief",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "FL",
-   "city": "Venice",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "EC135"
-   ],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "9664": {
    "id": "9664",
    "title": "Aviation Maintenance Technician 135",
@@ -764,6 +781,42 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-02"
+  },
+  {
+   "id": "10578",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "AZ",
+   "city": "Mesa",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-03"
+  },
+  {
+   "id": "9901",
+   "title": "Aviation Maintenance Technician 135 Relief",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "FL",
+   "city": "Venice",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-03"
   }
  ]
 }
