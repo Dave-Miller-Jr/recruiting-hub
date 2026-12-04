@@ -3,6 +3,28 @@
  "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
+  "13434": {
+   "id": "13434",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NJ",
+   "city": "West Milford",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$12,000 Location Stipend"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-04",
+   "new": true
+  },
   "13368": {
    "id": "13368",
    "title": "Helicopter Pilot",

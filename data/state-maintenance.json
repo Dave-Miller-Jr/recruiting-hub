@@ -122,21 +122,6 @@
    "firstSeen": "2026-11-24",
    "new": false
   },
-  "12708": {
-   "id": "12708",
-   "title": "Part 145 Quality Control Inspector",
-   "kinds": [
-    "quality"
-   ],
-   "st": "PA",
-   "city": "West Mifflin",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-12-03",
-   "new": true
-  },
   "12609": {
    "id": "12609",
    "title": "Aviation Maintenance Technician 135",
@@ -811,6 +796,22 @@
    "fr": [],
    "firstSeen": "2026-11-23",
    "new": false,
+   "removedOn": "2026-12-04"
+  },
+  {
+   "id": "12708",
+   "title": "Part 145 Quality Control Inspector",
+   "kinds": [
+    "quality"
+   ],
+   "st": "PA",
+   "city": "West Mifflin",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-03",
+   "new": true,
    "removedOn": "2026-12-04"
   }
  ]
