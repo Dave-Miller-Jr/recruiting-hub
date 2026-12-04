@@ -1,8 +1,23 @@
 {
  "lastRun": "2026-12-04",
- "total": 329,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
+  "13369": {
+   "id": "13369",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "GA",
+   "city": "Springfield",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-04",
+   "new": true
+  },
   "13237": {
    "id": "13237",
    "title": "Travel Flight Paramedic",
@@ -208,23 +223,6 @@
    "firstSeen": null,
    "new": false
   },
-  "11431": {
-   "id": "11431",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "NE",
-   "city": "North Platte",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$10,000 Sign on Bonus & $8,000 Annual Location Stipend"
-   ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "11351": {
    "id": "11351",
    "title": "Per Diem Flight Paramedic",
@@ -325,21 +323,6 @@
    ],
    "st": "AZ",
    "city": "Rio Rico",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10867": {
-   "id": "10867",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "GA",
-   "city": "Kennesaw",
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
@@ -980,5 +963,40 @@
    "new": false
   }
  },
- "removed": []
+ "removed": [
+  {
+   "id": "11431",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NE",
+   "city": "North Platte",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$10,000 Sign on Bonus & $8,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-04"
+  },
+  {
+   "id": "10867",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "GA",
+   "city": "Kennesaw",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-04"
+  }
+ ]
 }

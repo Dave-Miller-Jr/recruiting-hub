@@ -1,8 +1,30 @@
 {
  "lastRun": "2026-12-04",
- "total": 329,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
+  "13368": {
+   "id": "13368",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "MA",
+   "city": "Fitchburg",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$10,000 Location Stipend"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-04",
+   "new": true
+  },
   "13104": {
    "id": "13104",
    "title": "Helicopter Pilot",
@@ -1421,28 +1443,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9986": {
-   "id": "9986",
-   "title": "Regional Relief Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "CA",
-   "city": "Home-based",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign On Bonus"
-   ],
-   "ac": [
-    "Bell 407"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
   "9972": {
    "id": "9972",
    "title": "Helicopter Pilot",
@@ -2786,6 +2786,29 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-02"
+  },
+  {
+   "id": "9986",
+   "title": "Regional Relief Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "CA",
+   "city": "Home-based",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign On Bonus"
+   ],
+   "ac": [
+    "Bell 407"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-04"
   }
  ]
 }

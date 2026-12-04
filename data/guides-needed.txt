@@ -1,7 +1,9 @@
 FL|Marianna
 GA|Oxford
+GA|Springfield
 IL|Rockford
 KY|Elizabethtown
+MA|Fitchburg
 MO|Sullivan
 NV|Gardnerville
 NV|Mesquite

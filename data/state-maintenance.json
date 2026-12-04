@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-04",
- "total": 329,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
   "13204": {
@@ -136,23 +136,6 @@
    "fr": [],
    "firstSeen": "2026-12-03",
    "new": true
-  },
-  "12642": {
-   "id": "12642",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "TN",
-   "city": "Sevierville",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "EC135"
-   ],
-   "fr": [],
-   "firstSeen": "2026-11-23",
-   "new": false
   },
   "12609": {
    "id": "12609",
@@ -811,6 +794,24 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-03"
+  },
+  {
+   "id": "12642",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "TN",
+   "city": "Sevierville",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [],
+   "firstSeen": "2026-11-23",
+   "new": false,
+   "removedOn": "2026-12-04"
   }
  ]
 }

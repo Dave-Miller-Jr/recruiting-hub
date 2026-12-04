@@ -1,8 +1,25 @@
 {
  "lastRun": "2026-12-04",
- "total": 329,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
+  "13500": {
+   "id": "13500",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "SD",
+   "city": "Rapid City",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$8,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-04",
+   "new": true
+  },
   "13236": {
    "id": "13236",
    "title": "Travel Flight Nurse",
@@ -314,23 +331,6 @@
    "city": "Pensacola",
    "type": "Regular Full-Time",
    "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "11306": {
-   "id": "11306",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "KS",
-   "city": "Liberal",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$6,000 Annual Stipend"
-   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -1248,6 +1248,24 @@
    "firstSeen": "2026-11-19",
    "new": false,
    "removedOn": "2026-12-03"
+  },
+  {
+   "id": "11306",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "KS",
+   "city": "Liberal",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$6,000 Annual Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-04"
   }
  ]
 }
