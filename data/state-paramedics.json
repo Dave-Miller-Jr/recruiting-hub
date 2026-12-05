@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-04",
- "total": 326,
+ "lastRun": "2026-12-05",
+ "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
   "13369": {
@@ -578,21 +578,6 @@
    "firstSeen": null,
    "new": false
   },
-  "10246": {
-   "id": "10246",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "AZ",
-   "city": "Tucson",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "10133": {
    "id": "10133",
    "title": "Flight Paramedic",
@@ -997,6 +982,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-04"
+  },
+  {
+   "id": "10246",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "AZ",
+   "city": "Tucson",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-05"
   }
  ]
 }

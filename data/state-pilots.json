@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-04",
- "total": 326,
+ "lastRun": "2026-12-05",
+ "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
   "13434": {
@@ -134,7 +134,7 @@
     "VFR"
    ],
    "firstSeen": "2026-11-30",
-   "new": true
+   "new": false
   },
   "13007": {
    "id": "13007",
@@ -156,7 +156,7 @@
     "IFR"
    ],
    "firstSeen": "2026-11-30",
-   "new": true
+   "new": false
   },
   "12972": {
    "id": "12972",
@@ -178,7 +178,7 @@
     "VFR"
    ],
    "firstSeen": "2026-11-30",
-   "new": true
+   "new": false
   },
   "12939": {
    "id": "12939",
@@ -200,7 +200,7 @@
     "IFR"
    ],
    "firstSeen": "2026-11-30",
-   "new": true
+   "new": false
   },
   "12643": {
    "id": "12643",
@@ -584,28 +584,6 @@
     "IFR"
    ],
    "firstSeen": null,
-   "new": false
-  },
-  "11473": {
-   "id": "11473",
-   "title": "Pilot Rotor Wing",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "AZ",
-   "city": "Payson",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-On Bonus"
-   ],
-   "ac": [
-    "AS350"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": "2026-11-19",
    "new": false
   },
   "11352": {
@@ -1236,28 +1214,6 @@
    ],
    "ac": [
     "EC135"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
-  "10353": {
-   "id": "10353",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "AR",
-   "city": "Arkadelphia",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$20,000 Location Stipend"
-   ],
-   "ac": [
-    "Bell 407"
    ],
    "fr": [
     "VFR"
@@ -2539,29 +2495,6 @@
  },
  "removed": [
   {
-   "id": "11347",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "CO",
-   "city": "Lakewood",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign On Bonus"
-   ],
-   "ac": [
-    "AS350"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-20"
-  },
-  {
    "id": "10670",
    "title": "Helicopter Pilot",
    "kinds": [
@@ -2831,6 +2764,52 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-04"
+  },
+  {
+   "id": "11473",
+   "title": "Pilot Rotor Wing",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "AZ",
+   "city": "Payson",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-On Bonus"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-05"
+  },
+  {
+   "id": "10353",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "AR",
+   "city": "Arkadelphia",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$20,000 Location Stipend"
+   ],
+   "ac": [
+    "Bell 407"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-05"
   }
  ]
 }
