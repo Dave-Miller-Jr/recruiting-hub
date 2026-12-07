@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-06",
+ "lastRun": "2026-12-07",
  "total": 323,
  "baseline": "2026-11-14",
  "jobs": {
@@ -67,7 +67,7 @@
     "IFR"
    ],
    "firstSeen": "2026-12-02",
-   "new": true
+   "new": false
   },
   "13071": {
    "id": "13071",
@@ -89,7 +89,7 @@
     "VFR"
    ],
    "firstSeen": "2026-12-02",
-   "new": true
+   "new": false
   },
   "13040": {
    "id": "13040",
@@ -111,7 +111,7 @@
     "VFR"
    ],
    "firstSeen": "2026-12-02",
-   "new": true
+   "new": false
   },
   "13008": {
    "id": "13008",
