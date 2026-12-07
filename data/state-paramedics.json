@@ -1,8 +1,83 @@
 {
  "lastRun": "2026-12-07",
- "total": 323,
+ "total": 327,
  "baseline": "2026-11-14",
  "jobs": {
+  "13632": {
+   "id": "13632",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "TX",
+   "city": "Uvalde",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
+  "13599": {
+   "id": "13599",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "AZ",
+   "city": "Cottonwood",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
+  "13533": {
+   "id": "13533",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NM",
+   "city": "Las Cruces",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
+  "13435": {
+   "id": "13435",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NY",
+   "city": "Westernville",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
+  "13401": {
+   "id": "13401",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "KY",
+   "city": "Glasgow",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
   "13369": {
    "id": "13369",
    "title": "Flight Paramedic",
@@ -864,23 +939,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9047": {
-   "id": "9047",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "NM",
-   "city": "Carlsbad",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$13,700 Annual Stipend and $10K Sign on"
-   ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "9045": {
    "id": "9045",
    "title": "Flight Paramedic",
@@ -998,6 +1056,24 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-05"
+  },
+  {
+   "id": "9047",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NM",
+   "city": "Carlsbad",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$13,700 Annual Stipend and $10K Sign on"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-07"
   }
  ]
 }

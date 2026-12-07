@@ -1,3 +1,4 @@
+AZ|Cottonwood
 FL|Leesburg
 FL|Marianna
 GA|Oxford
@@ -13,3 +14,4 @@ NY|Ticonderoga
 PA|Gettysburg
 PA|North East
 TN|Sevierville
+WA|Bellingham

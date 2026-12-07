@@ -1,8 +1,30 @@
 {
  "lastRun": "2026-12-07",
- "total": 323,
+ "total": 327,
  "baseline": "2026-11-14",
  "jobs": {
+  "13566": {
+   "id": "13566",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "WA",
+   "city": "Bellingham",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-On Bonus"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
   "13434": {
    "id": "13434",
    "title": "Helicopter Pilot",

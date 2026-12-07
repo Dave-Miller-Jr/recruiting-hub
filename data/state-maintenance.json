@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-07",
- "total": 323,
+ "total": 327,
  "baseline": "2026-11-14",
  "jobs": {
   "13467": {
@@ -202,6 +202,21 @@
    "firstSeen": null,
    "new": false
   },
+  "10952": {
+   "id": "10952",
+   "title": "Quality Engineer",
+   "kinds": [
+    "quality"
+   ],
+   "st": "CO",
+   "city": "Englewood",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-07",
+   "new": true
+  },
   "10868": {
    "id": "10868",
    "title": "Aviation Maintenance Technician 135",
@@ -263,21 +278,6 @@
    "ac": [
     "EC145"
    ],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10669": {
-   "id": "10669",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "CA",
-   "city": "San Bernardino",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
    "fr": [],
    "firstSeen": null,
    "new": false
@@ -417,23 +417,6 @@
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10489": {
-   "id": "10489",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "OH",
-   "city": "Hamilton",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "EC145"
-   ],
    "fr": [],
    "firstSeen": null,
    "new": false
@@ -791,6 +774,40 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-05"
+  },
+  {
+   "id": "10669",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "CA",
+   "city": "San Bernardino",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-07"
+  },
+  {
+   "id": "10489",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "OH",
+   "city": "Hamilton",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC145"
+   ],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-07"
   }
  ]
 }
