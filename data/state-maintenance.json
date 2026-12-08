@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-08",
- "total": 327,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
   "13467": {
@@ -166,6 +166,21 @@
    "fr": [],
    "firstSeen": null,
    "new": false
+  },
+  "11386": {
+   "id": "11386",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "CA",
+   "city": "San Bernardino",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-08",
+   "new": true
   },
   "11311": {
    "id": "11311",

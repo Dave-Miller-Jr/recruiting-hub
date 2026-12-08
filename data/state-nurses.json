@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-08",
- "total": 327,
+ "total": 326,
  "baseline": "2026-11-14",
  "jobs": {
   "13500": {
@@ -116,6 +116,23 @@
    "fr": [],
    "firstSeen": "2026-11-23",
    "new": false
+  },
+  "12576": {
+   "id": "12576",
+   "title": "Travel Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "NY",
+   "city": "Potsdam",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$30,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-08",
+   "new": true
   },
   "12550": {
    "id": "12550",
@@ -875,21 +892,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9965": {
-   "id": "9965",
-   "title": "Clinical Base Nurse III",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "TX",
-   "city": "Uvalde",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "9962": {
    "id": "9962",
    "title": "Flight Nurse",
@@ -1268,6 +1270,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-04"
+  },
+  {
+   "id": "9965",
+   "title": "Clinical Base Nurse III",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "TX",
+   "city": "Uvalde",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-08"
   }
  ]
 }

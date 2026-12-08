@@ -1,6 +1,7 @@
 AZ|Cottonwood
 FL|Leesburg
 FL|Marianna
+GA|Jasper
 GA|Oxford
 GA|Springfield
 IL|Rockford
