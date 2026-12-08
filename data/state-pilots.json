@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-07",
+ "lastRun": "2026-12-08",
  "total": 327,
  "baseline": "2026-11-14",
  "jobs": {
@@ -2516,52 +2516,6 @@
   }
  },
  "removed": [
-  {
-   "id": "10960",
-   "title": "Regional Relief Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "WA",
-   "city": "Bremerton",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign On Bonus"
-   ],
-   "ac": [
-    "EC135"
-   ],
-   "fr": [
-    "IFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-23"
-  },
-  {
-   "id": "9990",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "WY",
-   "city": "Casper",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$20,000 Stipend"
-   ],
-   "ac": [
-    "Bell 407"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-23"
-  },
   {
    "id": "11690",
    "title": "Helicopter Pilot",
