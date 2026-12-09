@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-08",
- "total": 326,
+ "lastRun": "2026-12-09",
+ "total": 325,
  "baseline": "2026-11-14",
  "jobs": {
   "13566": {
@@ -45,7 +45,7 @@
     "VFR"
    ],
    "firstSeen": "2026-12-04",
-   "new": true
+   "new": false
   },
   "13368": {
    "id": "13368",
@@ -67,7 +67,7 @@
     "VFR"
    ],
    "firstSeen": "2026-12-04",
-   "new": true
+   "new": false
   },
   "13104": {
    "id": "13104",
@@ -2493,75 +2493,6 @@
   }
  },
  "removed": [
-  {
-   "id": "11690",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "FL",
-   "city": "Stuart",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-on Bonus"
-   ],
-   "ac": [
-    "EC130"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-24"
-  },
-  {
-   "id": "11686",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "GA",
-   "city": "Kennesaw",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-on Bonus"
-   ],
-   "ac": [
-    "EC145"
-   ],
-   "fr": [
-    "IFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-24"
-  },
-  {
-   "id": "10159",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "NJ",
-   "city": "Woodbine",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Stipend"
-   ],
-   "ac": [
-    "EC145"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-24"
-  },
   {
    "id": "10753",
    "title": "Helicopter Pilot - Maintenance Support",
