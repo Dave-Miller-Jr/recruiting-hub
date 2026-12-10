@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-09",
+ "lastRun": "2026-12-10",
  "total": 318,
  "baseline": "2026-11-14",
  "jobs": {
@@ -16,7 +16,7 @@
    "ac": [],
    "fr": [],
    "firstSeen": "2026-12-05",
-   "new": true
+   "new": false
   },
   "13204": {
    "id": "13204",
@@ -630,25 +630,6 @@
   }
  },
  "removed": [
-  {
-   "id": "10533",
-   "title": "Aviation Maintenance Technician 135 Apprentice",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "KY",
-   "city": "Louisville",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "EC130",
-    "EC145"
-   ],
-   "fr": [],
-   "firstSeen": "2026-11-24",
-   "new": true,
-   "removedOn": "2026-11-25"
-  },
   {
    "id": "10425",
    "title": "Aviation Maintenance Technician 135",
