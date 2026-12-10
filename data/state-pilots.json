@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-09",
- "total": 325,
+ "total": 318,
  "baseline": "2026-11-14",
  "jobs": {
   "13566": {
@@ -268,28 +268,6 @@
    "firstSeen": "2026-11-23",
    "new": false
   },
-  "12513": {
-   "id": "12513",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "CO",
-   "city": "Frisco",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign On Bonus"
-   ],
-   "ac": [
-    "AS350"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": "2026-11-24",
-   "new": false
-  },
   "12510": {
    "id": "12510",
    "title": "Fixed Wing Regional Relief Pilot",
@@ -503,26 +481,6 @@
     "VFR"
    ],
    "firstSeen": null,
-   "new": false
-  },
-  "11550": {
-   "id": "11550",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "NV",
-   "city": "Mesquite",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign On Bonus"
-   ],
-   "ac": [],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": "2026-11-19",
    "new": false
   },
   "11480": {
@@ -864,28 +822,6 @@
    "type": "Regular Full-Time",
    "hl": [
     "$25,000 Stipend"
-   ],
-   "ac": [
-    "Bell 407"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
-  "10707": {
-   "id": "10707",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "TX",
-   "city": "Lockhart",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-on Bonus"
    ],
    "ac": [
     "Bell 407"
@@ -1940,28 +1876,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9040": {
-   "id": "9040",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "NY",
-   "city": "Sidney",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$30,000 Annual Stipend"
-   ],
-   "ac": [
-    "EC130"
-   ],
-   "fr": [
-    "VFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
   "9033": {
    "id": "9033",
    "title": "Helicopter Pilot",
@@ -2674,6 +2588,96 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-08"
+  },
+  {
+   "id": "12513",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "CO",
+   "city": "Frisco",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign On Bonus"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-11-24",
+   "new": false,
+   "removedOn": "2026-12-09"
+  },
+  {
+   "id": "11550",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NV",
+   "city": "Mesquite",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-09"
+  },
+  {
+   "id": "10707",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "TX",
+   "city": "Lockhart",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-on Bonus"
+   ],
+   "ac": [
+    "Bell 407"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-09"
+  },
+  {
+   "id": "9040",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NY",
+   "city": "Sidney",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$30,000 Annual Stipend"
+   ],
+   "ac": [
+    "EC130"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-09"
   }
  ]
 }

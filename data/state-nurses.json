@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-12-09",
- "total": 325,
+ "total": 318,
  "baseline": "2026-11-14",
  "jobs": {
   "13500": {
@@ -168,23 +168,6 @@
    "firstSeen": "2026-11-24",
    "new": false
   },
-  "12516": {
-   "id": "12516",
-   "title": "Travel Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "WY",
-   "city": "Casper",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$30,000 Sign On Bonus"
-   ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-11-25",
-   "new": false
-  },
   "12346": {
    "id": "12346",
    "title": "Flight Nurse",
@@ -317,21 +300,6 @@
    ],
    "st": "NY",
    "city": "Westernville",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "11688": {
-   "id": "11688",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "GA",
-   "city": "Hinesville",
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
@@ -943,21 +911,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9895": {
-   "id": "9895",
-   "title": "Flight Nurse I",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "AL",
-   "city": "Evergreen",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "9864": {
    "id": "9864",
    "title": "Flight Nurse",
@@ -1286,6 +1239,56 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-08"
+  },
+  {
+   "id": "12516",
+   "title": "Travel Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "WY",
+   "city": "Casper",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$30,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-25",
+   "new": false,
+   "removedOn": "2026-12-09"
+  },
+  {
+   "id": "11688",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "GA",
+   "city": "Hinesville",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-09"
+  },
+  {
+   "id": "9895",
+   "title": "Flight Nurse I",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "AL",
+   "city": "Evergreen",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-09"
   }
  ]
 }
