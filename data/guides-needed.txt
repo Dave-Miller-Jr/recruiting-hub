@@ -1,6 +1,8 @@
 AZ|Cottonwood
+CO|Durango
+CO|Fort Morgan
+CO|Hugo
 FL|Leesburg
-FL|Marianna
 GA|Jasper
 GA|Oxford
 GA|Springfield
@@ -12,6 +14,7 @@ NJ|West Milford
 NV|Gardnerville
 NY|Ticonderoga
 PA|Gettysburg
+PA|Kutztown
 PA|North East
 TN|Sevierville
 WA|Bellingham

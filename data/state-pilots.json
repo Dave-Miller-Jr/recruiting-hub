@@ -1,8 +1,118 @@
 {
  "lastRun": "2026-12-10",
- "total": 318,
+ "total": 319,
  "baseline": "2026-11-14",
  "jobs": {
+  "14062": {
+   "id": "14062",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "AZ",
+   "city": "Mesa",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign On Bonus"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
+  "14061": {
+   "id": "14061",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "CO",
+   "city": "Hugo",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$25,000 Stipend"
+   ],
+   "ac": [
+    "Bell 407"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
+  "13995": {
+   "id": "13995",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "CO",
+   "city": "Fort Morgan",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$25,000 Stipend"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
+  "13897": {
+   "id": "13897",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "PA",
+   "city": "Kutztown",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$7,500 Location Stipend"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
+  "13864": {
+   "id": "13864",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "CO",
+   "city": "Durango",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-On Bonus"
+   ],
+   "ac": [
+    "AS350"
+   ],
+   "fr": [
+    "VFR"
+   ],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
   "13566": {
    "id": "13566",
    "title": "Helicopter Pilot",
@@ -1409,7 +1519,7 @@
    ],
    "st": "CO",
    "city": "Greenwood Village",
-   "type": "Temporary Full-Time",
+   "type": "Regular Full-Time",
    "hl": [],
    "ac": [
     "EC130"

@@ -1,8 +1,25 @@
 {
  "lastRun": "2026-12-10",
- "total": 318,
+ "total": 319,
  "baseline": "2026-11-14",
  "jobs": {
+  "13830": {
+   "id": "13830",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "WY",
+   "city": "Casper",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$10,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-10",
+   "new": true
+  },
   "13698": {
    "id": "13698",
    "title": "Flight Paramedic",
@@ -236,21 +253,6 @@
    "firstSeen": "2026-11-20",
    "new": false
   },
-  "12378": {
-   "id": "12378",
-   "title": "Per Diem Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "FL",
-   "city": "Marianna",
-   "type": "Per Diem",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-11-19",
-   "new": false
-  },
   "12313": {
    "id": "12313",
    "title": "Flight Paramedic",
@@ -390,21 +392,6 @@
    "firstSeen": null,
    "new": false
   },
-  "10954": {
-   "id": "10954",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "CA",
-   "city": "Visalia",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "10903": {
    "id": "10903",
    "title": "Flight Paramedic I",
@@ -475,21 +462,6 @@
    ],
    "st": "AZ",
    "city": "Prescott",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10601": {
-   "id": "10601",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "IL",
-   "city": "Highland",
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
@@ -1090,6 +1062,54 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-08"
+  },
+  {
+   "id": "12378",
+   "title": "Per Diem Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "FL",
+   "city": "Marianna",
+   "type": "Per Diem",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-10"
+  },
+  {
+   "id": "10954",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "CA",
+   "city": "Visalia",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-10"
+  },
+  {
+   "id": "10601",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "IL",
+   "city": "Highland",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-10"
   }
  ]
 }
