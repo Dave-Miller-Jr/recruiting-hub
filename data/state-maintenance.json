@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-10",
- "total": 319,
+ "lastRun": "2026-12-11",
+ "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
   "13467": {
@@ -493,25 +493,6 @@
    "firstSeen": null,
    "new": false
   },
-  "10384": {
-   "id": "10384",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "AR",
-   "city": "Texarkana",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$10,000 Annual Stipend"
-   ],
-   "ac": [
-    "Bell 407"
-   ],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "10224": {
    "id": "10224",
    "title": "Avionics Aviation Maintenance Technician 145",
@@ -560,21 +541,6 @@
    "ac": [],
    "fr": [],
    "firstSeen": "2026-11-25",
-   "new": false
-  },
-  "9912": {
-   "id": "9912",
-   "title": "Systems Aviation Maintenance Technician 145",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "AZ",
-   "city": "Mesa",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
    "new": false
   },
   "9664": {
@@ -789,6 +755,42 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-10"
+  },
+  {
+   "id": "10384",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "AR",
+   "city": "Texarkana",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$10,000 Annual Stipend"
+   ],
+   "ac": [
+    "Bell 407"
+   ],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-11"
+  },
+  {
+   "id": "9912",
+   "title": "Systems Aviation Maintenance Technician 145",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "AZ",
+   "city": "Mesa",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-11"
   }
  ]
 }
