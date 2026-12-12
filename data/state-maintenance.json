@@ -3,6 +3,23 @@
  "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
+  "14161": {
+   "id": "14161",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "PA",
+   "city": "Greensburg",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$5,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-11",
+   "new": true
+  },
   "13467": {
    "id": "13467",
    "title": "Aviation Maintenance Technician 135",
@@ -202,7 +219,7 @@
   },
   "10868": {
    "id": "10868",
-   "title": "Aviation Maintenance Technician 135",
+   "title": "SR Aviation Maintenance Technician 135",
    "kinds": [
     "mechanic"
    ],

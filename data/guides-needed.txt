@@ -6,6 +6,7 @@ FL|Leesburg
 GA|Jasper
 GA|Oxford
 GA|Springfield
+ID|Salmon
 IL|Rockford
 KY|Elizabethtown
 MA|Fitchburg
@@ -14,6 +15,7 @@ NJ|West Milford
 NV|Gardnerville
 NY|Ticonderoga
 PA|Gettysburg
+PA|Greensburg
 PA|Kutztown
 PA|North East
 TN|Sevierville

@@ -3,6 +3,28 @@
  "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
+  "14160": {
+   "id": "14160",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "PA",
+   "city": "Greensburg",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$20,000 Location Stipend"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": "2026-12-11",
+   "new": true
+  },
   "14062": {
    "id": "14062",
    "title": "Helicopter Pilot",
@@ -688,28 +710,6 @@
    "type": "Regular Full-Time",
    "hl": [
     "$15,000 Sign on Bonus"
-   ],
-   "ac": [
-    "EC135"
-   ],
-   "fr": [
-    "IFR"
-   ],
-   "firstSeen": null,
-   "new": false
-  },
-  "11348": {
-   "id": "11348",
-   "title": "Helicopter Pilot",
-   "kinds": [
-    "pilot",
-    "helicopter"
-   ],
-   "st": "NY",
-   "city": "Dexter",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$15,000 Sign-on Bonus"
    ],
    "ac": [
     "EC135"
@@ -2769,6 +2769,29 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-09"
+  },
+  {
+   "id": "11348",
+   "title": "Helicopter Pilot",
+   "kinds": [
+    "pilot",
+    "helicopter"
+   ],
+   "st": "NY",
+   "city": "Dexter",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$15,000 Sign-on Bonus"
+   ],
+   "ac": [
+    "EC135"
+   ],
+   "fr": [
+    "IFR"
+   ],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-11"
   }
  ]
 }

@@ -3,6 +3,38 @@
  "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
+  "14193": {
+   "id": "14193",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "ID",
+   "city": "Salmon",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-11",
+   "new": true
+  },
+  "14162": {
+   "id": "14162",
+   "title": "Travel Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "WY",
+   "city": "Casper",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$20,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-11",
+   "new": true
+  },
   "13830": {
    "id": "13830",
    "title": "Flight Paramedic",
@@ -182,7 +214,7 @@
    "city": "Yuma",
    "type": "Regular Full-Time",
    "hl": [
-    "$6,000 Annual Location Stipend and up to $30,000 Sign on Bonus"
+    "$6,000 Annual Location Stipend and $8,000 Sign on Bonus"
    ],
    "ac": [],
    "fr": [],
@@ -407,6 +439,23 @@
    "firstSeen": null,
    "new": false
   },
+  "10852": {
+   "id": "10852",
+   "title": "Travel Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NE",
+   "city": "Omaha",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$20,000 Sign On Bonus"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-11",
+   "new": true
+  },
   "10848": {
    "id": "10848",
    "title": "Flight Paramedic",
@@ -511,21 +560,6 @@
    "hl": [
     "$10,000 Sign on Bonus & $8,000 Annual Location Stipend"
    ],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10477": {
-   "id": "10477",
-   "title": "Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "AZ",
-   "city": "Goodyear",
-   "type": "Regular Full-Time",
-   "hl": [],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -1110,6 +1144,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-10"
+  },
+  {
+   "id": "10477",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "AZ",
+   "city": "Goodyear",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-11"
   }
  ]
 }
