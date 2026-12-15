@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-14",
- "total": 317,
+ "lastRun": "2026-12-15",
+ "total": 315,
  "baseline": "2026-11-14",
  "jobs": {
   "14161": {
@@ -493,6 +493,23 @@
    "firstSeen": null,
    "new": false
   },
+  "10426": {
+   "id": "10426",
+   "title": "Aviation Maintenance Technician 135",
+   "kinds": [
+    "mechanic"
+   ],
+   "st": "KY",
+   "city": "Jamestown",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [
+    "EC130"
+   ],
+   "fr": [],
+   "firstSeen": "2026-12-15",
+   "new": true
+  },
   "10399": {
    "id": "10399",
    "title": "Aviation Maintenance Technician 135",
@@ -750,24 +767,6 @@
    "type": "Regular Full-Time",
    "hl": [],
    "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-12-10"
-  },
-  {
-   "id": "10426",
-   "title": "Aviation Maintenance Technician 135",
-   "kinds": [
-    "mechanic"
-   ],
-   "st": "KY",
-   "city": "Jamestown",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [
-    "EC130"
-   ],
    "fr": [],
    "firstSeen": null,
    "new": false,

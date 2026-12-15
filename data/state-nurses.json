@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-14",
- "total": 317,
+ "lastRun": "2026-12-15",
+ "total": 315,
  "baseline": "2026-11-14",
  "jobs": {
   "13500": {
@@ -110,7 +110,7 @@
    "city": "Yuma",
    "type": "Regular Full-Time",
    "hl": [
-    "$6,000 Annual Location Stipend and $8,000 Sign on Bonus"
+    "$6,000 Annual Location Stipend and up to $30,000 Sign on Bonus DOE"
    ],
    "ac": [],
    "fr": [],
@@ -598,7 +598,9 @@
    "st": "IL",
    "city": "Murphysboro",
    "type": "Regular Full-Time",
-   "hl": [],
+   "hl": [
+    "$10,000 Sign On Bonus"
+   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -851,21 +853,6 @@
    "firstSeen": null,
    "new": false
   },
-  "9864": {
-   "id": "9864",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "IL",
-   "city": "Granite City",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "9796": {
    "id": "9796",
    "title": "Flight Nurse Float - South Central",
@@ -1064,22 +1051,6 @@
   }
  },
  "removed": [
-  {
-   "id": "11232",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "UT",
-   "city": "Lehi",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false,
-   "removedOn": "2026-11-30"
-  },
   {
    "id": "12213",
    "title": "Flight Nurse",
@@ -1293,6 +1264,22 @@
    "firstSeen": null,
    "new": false,
    "removedOn": "2026-12-11"
+  },
+  {
+   "id": "9864",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "IL",
+   "city": "Granite City",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-15"
   }
  ]
 }
