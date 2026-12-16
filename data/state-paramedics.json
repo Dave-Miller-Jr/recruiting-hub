@@ -1,8 +1,40 @@
 {
  "lastRun": "2026-12-15",
- "total": 315,
+ "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
+  "14427": {
+   "id": "14427",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "AZ",
+   "city": "Yuma",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$8,000 Sign on Bonus and $6,000 Annual Location Stipend"
+   ],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-15",
+   "new": true
+  },
+  "14359": {
+   "id": "14359",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "CA",
+   "city": "Imperial",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-15",
+   "new": true
+  },
   "14193": {
    "id": "14193",
    "title": "Flight Paramedic",
@@ -285,6 +317,21 @@
    "firstSeen": "2026-11-20",
    "new": false
   },
+  "12346": {
+   "id": "12346",
+   "title": "Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NE",
+   "city": "Omaha",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-15",
+   "new": true
+  },
   "12313": {
    "id": "12313",
    "title": "Flight Paramedic",
@@ -451,23 +498,6 @@
    "city": "Wallkill",
    "type": "Regular Full-Time",
    "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10760": {
-   "id": "10760",
-   "title": "Travel Flight Paramedic",
-   "kinds": [
-    "paramedic"
-   ],
-   "st": "NE",
-   "city": "Crete",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$20,000 Sign On Bonus"
-   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -1163,6 +1193,24 @@
    "city": "Granite City",
    "type": "Regular Full-Time",
    "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-15"
+  },
+  {
+   "id": "10760",
+   "title": "Travel Flight Paramedic",
+   "kinds": [
+    "paramedic"
+   ],
+   "st": "NE",
+   "city": "Crete",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$20,000 Sign On Bonus"
+   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,

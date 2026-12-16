@@ -1,8 +1,23 @@
 {
  "lastRun": "2026-12-15",
- "total": 315,
+ "total": 317,
  "baseline": "2026-11-14",
  "jobs": {
+  "14556": {
+   "id": "14556",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "CA",
+   "city": "Barstow",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-12-15",
+   "new": true
+  },
   "13500": {
    "id": "13500",
    "title": "Flight Nurse",
@@ -166,21 +181,6 @@
    "ac": [],
    "fr": [],
    "firstSeen": "2026-11-24",
-   "new": false
-  },
-  "12346": {
-   "id": "12346",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "NE",
-   "city": "Omaha",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": "2026-11-19",
    "new": false
   },
   "12279": {
@@ -495,21 +495,6 @@
    "firstSeen": null,
    "new": false
   },
-  "10625": {
-   "id": "10625",
-   "title": "Flight Nurse",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "NE",
-   "city": "Omaha",
-   "type": "Regular Full-Time",
-   "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
   "10617": {
    "id": "10617",
    "title": "Flight Nurse",
@@ -550,23 +535,6 @@
    "city": "Show Low",
    "type": "Regular Full-Time",
    "hl": [],
-   "ac": [],
-   "fr": [],
-   "firstSeen": null,
-   "new": false
-  },
-  "10502": {
-   "id": "10502",
-   "title": "Flight Nurse Float - North Central Region",
-   "kinds": [
-    "nurse"
-   ],
-   "st": "ZZ",
-   "city": "",
-   "type": "Regular Full-Time",
-   "hl": [
-    "$30,000 Sign-on Bonus For Internal/External"
-   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,
@@ -1275,6 +1243,56 @@
    "city": "Granite City",
    "type": "Regular Full-Time",
    "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-15"
+  },
+  {
+   "id": "12346",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "NE",
+   "city": "Omaha",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": "2026-11-19",
+   "new": false,
+   "removedOn": "2026-12-15"
+  },
+  {
+   "id": "10625",
+   "title": "Flight Nurse",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "NE",
+   "city": "Omaha",
+   "type": "Regular Full-Time",
+   "hl": [],
+   "ac": [],
+   "fr": [],
+   "firstSeen": null,
+   "new": false,
+   "removedOn": "2026-12-15"
+  },
+  {
+   "id": "10502",
+   "title": "Flight Nurse Float - North Central Region",
+   "kinds": [
+    "nurse"
+   ],
+   "st": "ZZ",
+   "city": "",
+   "type": "Regular Full-Time",
+   "hl": [
+    "$30,000 Sign-on Bonus For Internal/External"
+   ],
    "ac": [],
    "fr": [],
    "firstSeen": null,
